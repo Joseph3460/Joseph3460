@@ -4,7 +4,6 @@
 Oyun geliştirme ve yapay zekâ ile ilgileniyorum. Öğrenerek ve gerçek projeler üreterek hangi alanda derinleşeceğimi keşfediyorum.
 
 - 🎯 **2027 yaz dönemi için zorunlu staj** fırsatı arıyorum (İstanbul)
-- 🎮 Şu an Godot 4 ile yapay zekâ destekli bir deste kurma oyunu geliştiriyorum
 - 📍 İstanbul
 
 ---
@@ -39,7 +38,7 @@ Oyun geliştirme ve yapay zekâ ile ilgileniyorum. Öğrenerek ve gerçek projel
 ## 🚀 Projeler
 
 ### 🎮 Rün Kulesi — *Godot 4, GDScript*
-Tur tabanlı, yapay zekâ destekli bir **deste kurma (deckbuilder) roguelike** oyunu. Oyuncu kuleyi kat kat tırmanıyor, kartlarla savaşıyor ve destesini güçlendiriyor.
+Tur tabanlı, bir **deste kurma (deckbuilder) roguelike** oyunu. Oyuncu kuleyi kat kat tırmanıyor, kartlarla savaşıyor ve destesini güçlendiriyor.
 - Oyun mantığını görsellerden ayıran katmanlı mimari
 - Kartlar ve düşmanlar için ortak, veri tabanlı **etki sistemi**
 - Dallanan harita üretimi, düşman yapay zekâsı, sürükle-bırak kart oynama
