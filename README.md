@@ -5,7 +5,7 @@ Oyun geliştirme ve yapay zekâ ile ilgileniyorum. Öğrenerek ve gerçek projel
 
 - 🎯 **2027 yaz dönemi için zorunlu staj** fırsatı arıyorum (İstanbul)
 - 📍 İstanbul
-
+- 🤖 **Yapay zekâ araçlarını yönetmede deneyimliyim**, projelerimi yapay zekâ destekli geliştiriyorum
 ---
 
 ## 🛠️ Kullandığım Teknolojiler
