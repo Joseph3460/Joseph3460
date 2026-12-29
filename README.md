@@ -51,7 +51,7 @@ Tur tabanlı, bir **deste kurma (deckbuilder) roguelike** oyunu. Oyuncu kuleyi k
 ### 🎓 [Öğrenci Bilgi Sistemi (OBS)](https://github.com/Joseph3460/OBS-Proje) — *C#, .NET*
 Öğrenci kaydı, not ve devamsızlık takibi yapan konsol uygulaması. Başarı raporu, sınıf ortalaması, en başarılı/başarısız öğrenci analizi ve konsolda not histogramı çizimi içeriyor.
 
-### 🌡️ IoT Tabanlı Sıcaklık Kontrollü Fan — *ESP32, Arduino (C++), Blynk*
+### 🌡️ [IoT Tabanlı Sıcaklık Kontrollü Fan](https://github.com/Joseph3460/esp32-iot-fan) — *ESP32, Arduino (C++), Blynk*
 Ortam sıcaklığı eşiği geçince fanı kendiliğinden açan, telefondan ve web panelinden izlenip yönetilebilen çalışan bir **IoT prototipi**.
 - **Donanım:** ESP32, DHT11 sıcaklık/nem sensörü, röle modülü, 5V fan, I2C ile bağlı SSD1306 OLED ekran
 - **Uzaktan kontrol:** Blynk bulutu üzerinden canlı izleme, fanı açıp kapatma, otomatik/manuel mod ve eşik sıcaklığı ayarı
