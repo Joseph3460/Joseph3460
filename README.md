@@ -15,14 +15,16 @@ Oyun geliştirme ve yapay zekâ ile ilgileniyorum. Öğrenerek ve gerçek projel
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=flat&logo=godotengine&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B%20(Arduino)-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 
-**Oyun Motorları ve Araçlar**
+**Oyun Motorları, Donanım ve Araçlar**
 
 ![Godot](https://img.shields.io/badge/Godot%204-478CBF?style=flat&logo=godotengine&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat&logo=androidstudio&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
@@ -49,6 +51,15 @@ Tur tabanlı, bir **deste kurma (deckbuilder) roguelike** oyunu. Oyuncu kuleyi k
 ### 🎓 [Öğrenci Bilgi Sistemi (OBS)](https://github.com/Joseph3460/OBS-Proje) — *C#, .NET*
 Öğrenci kaydı, not ve devamsızlık takibi yapan konsol uygulaması. Başarı raporu, sınıf ortalaması, en başarılı/başarısız öğrenci analizi ve konsolda not histogramı çizimi içeriyor.
 
+### 🌡️ IoT Tabanlı Sıcaklık Kontrollü Fan — *ESP32, Arduino (C++), Blynk*
+Ortam sıcaklığı eşiği geçince fanı kendiliğinden açan, telefondan ve web panelinden izlenip yönetilebilen çalışan bir **IoT prototipi**.
+- **Donanım:** ESP32, DHT11 sıcaklık/nem sensörü, röle modülü, 5V fan, I2C ile bağlı SSD1306 OLED ekran
+- **Uzaktan kontrol:** Blynk bulutu üzerinden canlı izleme, fanı açıp kapatma, otomatik/manuel mod ve eşik sıcaklığı ayarı
+- **Histerezis:** fan 28°C'de açılıp 27°C'de kapanır, böylece röle eşik çevresinde sürekli açılıp kapanmaz
+- **Bağlantı kopmasına dayanıklı:** internet gidince otomatik modda çalışmaya devam eder, Wi-Fi'a kendisi yeniden bağlanır
+- **Az veri kullanımı:** ölçümler yalnızca anlamlı bir değişimde ya da 5 dakikada bir buluta gönderilir
+- **Çözülen sorun:** 5V ile beslenen röle, ESP32'nin 3.3V sinyalini "kapat" olarak algılamadığı için fan sürekli açık kalıyordu; röle beslemesi 3.3V'a alınarak giderildi
+
 ---
 
 ## 🔭 Şu An Üzerinde Çalıştıklarım
@@ -67,6 +78,6 @@ Tur tabanlı, bir **deste kurma (deckbuilder) roguelike** oyunu. Oyuncu kuleyi k
 <details>
 <summary>🇬🇧 English summary</summary>
 
-I'm a 3rd-year **Computer Engineering** student at Tokat Gaziosmanpaşa University, interested in **game development** and **AI**. I mainly work with C#, Godot 4 and Python. I'm currently building *Rün Kulesi*, an AI-assisted deckbuilder roguelike in Godot 4, and looking for a **summer 2027 internship** in Istanbul.
+I'm a 3rd-year **Computer Engineering** student at Tokat Gaziosmanpaşa University, interested in **game development** and **AI**. I mainly work with C#, Godot 4 and Python. I'm currently building *Rün Kulesi*, an AI-assisted deckbuilder roguelike in Godot 4. I also built an ESP32-based smart fan with Blynk IoT remote control. I'm looking for a **summer 2027 internship** in Istanbul.
 
 </details>
